@@ -17,11 +17,11 @@ setInterval("runClock()", 1000)
 function runClock() {
 /*Store the current date and time*/
 var currentDay = new Date();
-var dateStr = currentDay.toLocalDateString();
+var dateStr = currentDay.toLocaleDateString();
 var timeStr = currentDay.toLocaleTimeString();
 
 /* Display the current date and time */
-dovcment.getElementById("dateNow").innerHTML = "m/d/y<br />h:m:s";
+docment.getElementById("dateNow").innerHTML =
 dateStr + "<br />" + timeStr;
 
 /*Calculate the days until January 1st */
