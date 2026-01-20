@@ -9,3 +9,5 @@
 
 */
 
+window.alert("Welcome to Tulsa");
+alert("Welcome to Tulsa");
