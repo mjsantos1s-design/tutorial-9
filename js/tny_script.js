@@ -13,7 +13,7 @@
 /*Store the current date and time*/
 var currentDay = New Date("May 23, 2018 14:35:05");
 var dateStr = currentDay.toLocalDateString();
-var timeStr = currentDay.toLocalDateString();
+var timeStr = currentDay.toLocalTimeString();
 
 /* Display the current date and time */
 dovcment.getElementById("dateNow").innerHTML = "m/d/y<br />h:m:s";
