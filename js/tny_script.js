@@ -21,7 +21,7 @@ var dateStr = currentDay.toLocaleDateString();
 var timeStr = currentDay.toLocaleTimeString();
 
 /* Display the current date and time */
-docment.getElementById("dateNow").innerHTML =
+document.getElementById("dateNow").innerHTML =
 dateStr + "<br />" + timeStr;
 
 /*Calculate the days until January 1st */
