@@ -1,3 +1,4 @@
+"use strict";
 /*
    New Perspectives on HTML5 and CSS3, 7th Edition
    Tutorial 9
@@ -9,5 +10,18 @@
 
 */
 
-window.alert("Welcome to Tulsa");
-alert("Welcome to Tulsa");
+/*Store the current date and time*/
+var currentDay = New Date("May 23, 2018 14:35:05");
+var dateStr = currentDay.toLocalDateString();
+var timeStr = currentDay.toLocalDateString();
+
+/* Display the current date and time */
+dovcment.getElementById("dateNow").innerHTML = "m/d/y<br />h:m:s";
+dateStr + "<br />" + timeStr;
+
+/*Display the time left until New Year's Eve*/
+document.getElementById("days").textContent = "dd";
+document.getElementById("hrs").textContent = "hh";
+document.getElementById("mins").textContent = "mm";
+document.getElementById("secs").textContent = "ss";
+
